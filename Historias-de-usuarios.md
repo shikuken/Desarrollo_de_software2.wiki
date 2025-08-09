@@ -35,4 +35,3 @@ H17: Como equipo de soporte quiero monitoreo y alertas para cumplir SLA del 99.5
 H18: Como usuario con discapacidad quiero usar la app con lector de pantalla para navegar sin barreras.
 
 H19: Como usuario quiero usar móvil y web para acceder desde cualquier dispositivo.
-[Historias_de_Usuario_Delivery.docx](https://github.com/user-attachments/files/21694135/Historias_de_Usuario_Delivery.docx)
