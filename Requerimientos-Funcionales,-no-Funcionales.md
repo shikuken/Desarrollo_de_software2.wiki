@@ -1,4 +1,5 @@
 Requisitos Funcionales:
+
 Creación de Perfiles de Usuario: Los usuarios deben poder crear y gestionar sus perfiles.
 
 Inicio de Sesión: Los usuarios deben poder iniciar sesión en la aplicación de manera segura.
