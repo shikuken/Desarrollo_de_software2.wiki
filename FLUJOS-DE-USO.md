@@ -1,6 +1,7 @@
 H1 – Registro de perfil
 Actor: Usuario
 Desencadenante: El usuario quiere crear una cuenta.
+
 Flujo principal:
 
 El usuario abre la app.
@@ -20,6 +21,7 @@ Resultado esperado: Perfil registrado y listo para recibir notificaciones.
 H2 – Actualizar datos y foto
 Actor: Usuario
 Desencadenante: El usuario quiere mantener su información actualizada.
+
 Flujo principal:
 
 El usuario inicia sesión.
