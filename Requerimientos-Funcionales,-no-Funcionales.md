@@ -1,4 +1,4 @@
-Requisitos Funcionales:
+## Requisitos Funcionales:
 
 Creación de Perfiles de Usuario: Los usuarios deben poder crear y gestionar sus perfiles.
 
@@ -24,7 +24,7 @@ Notificaciones: Los usuarios deben recibir notificaciones sobre el estado de sus
 
 Calificaciones y Reseñas: Los usuarios deben poder calificar y dejar reseñas sobre los restaurantes y repartidores.
 
-Requisitos No Funcionales:
+## Requisitos No Funcionales:
 
 Seguridad de Datos: La aplicación debe garantizar la protección de la información personal y de pago de los usuarios.
 
